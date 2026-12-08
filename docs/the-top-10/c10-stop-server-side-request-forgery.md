@@ -32,6 +32,7 @@ Be aware of [Unicode and other Character transformations](https://cheatsheetseri
 
 - [Server-Side Request Forgery Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet.html)
 - [A New Era of SSRF - Exploiting URL Parser in Trending Programming Languages!](https://cheatsheetseries.owasp.org/assets/Server_Side_Request_Forgery_Prevention_Cheat_Sheet_Orange_Tsai_Talk.pdf)
+- [SSRF Pentest: Vulnerabilities, Attacks, Exploits, AWS Metadata](https://en.hackita.it/articoli/ssrf/) — HackITA
 
 ## Tools
 
